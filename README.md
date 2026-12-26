@@ -16,10 +16,17 @@ Currently, I am expanding my **full-stack development** skills while continuing 
 
 
 ### Technical Stack
-* **Languages:** Python, Java, C, SQL (MySQL, PostgreSQL), JavaScript, HTML, CSS
-* **AI & Security:** Large Language Models (LLMs), RAG, Vector Databases (FAISS), Zero-Trust Architecture, Prompt Injection Detection
-* **Frameworks:** FastAPI, SQLAlchemy, Pydantic
-* **Infrastructure:** Linux (CLI) / WSL, Git, Ollama
+* **Languages:** Python, SQL (MySQL, PostgreSQL), Java, C, JavaScript, HTML, CSS
+* 
+* **Artificial Intelligence:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Prompt Engineering, Agentic AI,
+Multi-Agent Systems, Vector Databases
+
+* **Frameworks & Libraries:** FastAPI, Django, Bootstrap, SQLAlchemy, FAISS, Sentence-Transformers, Pydantic, NumPy, Seaborn
+* 
+* **Tools & Environments:** Git, GitHub, Docker, Postman, Ollama, Linux (CLI), WSL
+* 
+* **Cybersecurity:** Prompt Injection Detection, Secure Code Execution, Zero Trust, Incident Response, Basic Cryptography, Basic Digital
+Forensics
 
 ### Featured Architecture
 
